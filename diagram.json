@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "author": "Cat Feeder Project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-c3",
+      "id": "esp32",
+      "top": 0,
+      "left": 0,
+      "rotate": 0,
+      "skipped": false,
+      "sticky": false
+    },
+    {
+      "type": "wokwi-stepper-motor",
+      "id": "motor1",
+      "top": 100,
+      "left": 300,
+      "rotate": 0,
+      "skipped": false,
+      "sticky": false,
+      "attrs": {
+        "size": "28"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot1",
+      "top": 50,
+      "left": 550,
+      "rotate": 0,
+      "skipped": false,
+      "sticky": false,
+      "attrs": {
+        "value": "50"
+      }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pot2",
+      "top": 150,
+      "left": 550,
+      "rotate": 0,
+      "skipped": false,
+      "sticky": false,
+      "attrs": {
+        "value": "50"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 250,
+      "left": 550,
+      "rotate": 0,
+      "skipped": false,
+      "sticky": false,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-neopixel-ring",
+      "id": "feedback1",
+      "top": 350,
+      "left": 300,
+      "rotate": 0,
+      "skipped": false,
+      "sticky": false,
+      "attrs": {
+        "count": "12"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp32:GPIO2",
+      "motor1:IN1",
+      "black",
+      []
+    ],
+    [
+      "esp32:GPIO3",
+      "motor1:IN2",
+      "black",
+      []
+    ],
+    [
+      "esp32:GPIO4",
+      "motor1:IN3",
+      "black",
+      []
+    ],
+    [
+      "esp32:GPIO5",
+      "motor1:IN4",
+      "black",
+      []
+    ],
+    [
+      "esp32:GND",
+      "motor1:GND",
+      "black",
+      []
+    ],
+    [
+      "esp32:5V",
+      "motor1:5V",
+      "red",
+      []
+    ],
+    [
+      "esp32:GPIO0",
+      "pot1:PB",
+      "blue",
+      []
+    ],
+    [
+      "esp32:GND",
+      "pot1:GND",
+      "black",
+      []
+    ],
+    [
+      "esp32:5V",
+      "pot1:5V",
+      "red",
+      []
+    ],
+    [
+      "esp32:GPIO1",
+      "pot2:PB",
+      "blue",
+      []
+    ],
+    [
+      "esp32:GND",
+      "pot2:GND",
+      "black",
+      []
+    ],
+    [
+      "esp32:5V",
+      "pot2:5V",
+      "red",
+      []
+    ],
+    [
+      "esp32:GPIO6",
+      "btn1:1.l",
+      "green",
+      []
+    ],
+    [
+      "esp32:GND",
+      "btn1:2.r",
+      "black",
+      []
+    ]
+  ]
+}
